@@ -6,7 +6,8 @@ const PaymentTab = () => {
   return (
     <Box>
       <Typography variant="body1">
-        <a
+        Payment for the 2027 EMCC has not yet opened. An email will be sent to all registered teams and individuals when payment opens.
+        {/* <a
           href="https://secure.touchnet.com/C25385_ustores/web/store_cat.jsp?STOREID=2&CATID=55"
           target="_blank"
           rel="noopener noreferrer"
@@ -29,7 +30,7 @@ const PaymentTab = () => {
         <br />
         <br />
         After registration closes on January 9th, you will receive an email
-        confirming your payment.
+        confirming your payment. */}
       </Typography>{" "}
     </Box>
   );

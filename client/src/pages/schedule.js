@@ -28,11 +28,10 @@ const Schedule = () => {
       <SContent>
         <Typography variant="body1">
         <div style={{ color: "#9B1D31", textAlign: "left",  marginBottom: "10px", fontWeight: 700}}>
-              Information about the 2027 competition will be posted later in
-              the fall.
+              The schedule for the 2027 EMCC is not yet finalized. It will be similar to the schedule for the 2026 EMCC, shown below for reference. 
         </div>
-          The tentative schedule for EMCC 2026 is shown below, subject to
-          change.
+          {/* The tentative schedule for EMCC 2026 is shown below, subject to
+          change. */}
         </Typography>
         <br />
         <br />

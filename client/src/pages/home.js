@@ -25,8 +25,7 @@ const Home = () => {
           .
         </SHeroSubheading> */}
         <SHeroSubheading variant="h6">
-          Further details about the 2027 EMCC will be posted later in the fall. In the meantime, you can 
-          view the results, problems and solutions from past years' contests in the archives.
+          You can view the results, problems and solutions from past years' contests in the archives.
         </SHeroSubheading>
       </SHero>
       <br />

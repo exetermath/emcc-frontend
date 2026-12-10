@@ -1,6 +1,6 @@
 import React from "react";
 
-import { Box, Typography } from "@material-ui/core";
+import { Box } from "@material-ui/core";
 import MaterialTable from "material-table";
 import axios from "axios";
 import Swal from "sweetalert2";

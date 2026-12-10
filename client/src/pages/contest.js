@@ -38,15 +38,11 @@ const Contest = () => {
         <section id="general">
           <Typography variant="body1">
             <TableOfContents />
-            <div style={{ color: "#9B1D31", textAlign: "center", marginBottom: "20px", fontWeight: 700}}>
-              Information about the 2027 competition will be posted later in
-              the fall.
-            </div>
             <SContentHeading variant="h3">General Information</SContentHeading>
             The Exeter Math Club Competition is an annual math competition for
             middle schoolers. The competition is a day-long event that takes
-            place in-person at the Phillips Exeter Academy. The 2026 EMCC is on
-            Sunday, January 18, 2026 (MLK weekend).
+            place in-person at the Phillips Exeter Academy. The 2027 EMCC is on
+            Saturday, January 23, 2026.
             <br />
             <br />
             <center>
@@ -63,8 +59,7 @@ const Contest = () => {
             <SCaption>Figure 1: The Academy Building</SCaption>
             <br />
             <SLowkey variant="h5">Eligibility</SLowkey>
-            Students in eighth grade and below may participate. We encourage
-            elementary school students to participate as well!
+            Students in eighth grade and below may participate. 
             <br />
             <br />
             <SLowkey variant="h5">Teams</SLowkey>
@@ -103,7 +98,8 @@ const Contest = () => {
             <br /> */}
             <SLowkey variant="h5">Travel</SLowkey>
             Phillips Exeter Academy is located in Exeter, New Hampshire. We are
-            an hour's drive from the Boston Logan airport. This year, thanks to
+            an hour's drive from the Boston Logan airport. <br />
+            {/* This year, thanks to
             the generous support of our sponsor,{" "}
             <a href="https://www.hudsonrivertrading.com/">
               Hudson River Trading
@@ -112,7 +108,7 @@ const Contest = () => {
             or more. Please reach out to{" "}
             <a href="exetermathclub@gmail.com">exetermathclub@gmail.com</a> if
             you are interested in this. The subsidization will be offered on a
-            first-come, first-serve basis. <br />
+            first-come, first-serve basis. <br /> */}
             <br />
           </Typography>
         </section>
@@ -125,13 +121,6 @@ const Contest = () => {
             Round, the Team Round and the Guts Round. There is no distinction in
             the types of problems that may appear on each round. For each round,
             problems are roughly ordered in increasing difficulty. <br />
-            <br />
-            <b>
-              The scoring weights of each round have been adjusted for EMCC
-              2026. Moreover, the Guts Round has been changed from 8 rounds of 3
-              problems to 6 rounds of 4 problems.
-            </b>
-            <br />
             <br />
             <SLowkey variant="h5">Speed Round</SLowkey>
             The Speed Round is the first of two individual rounds. There are 20
