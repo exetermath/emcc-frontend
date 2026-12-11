@@ -16,8 +16,8 @@ const AboutUs = () => {
       <SHeading variant="h2">About Us</SHeading>
       <Typography variant="body1">
         In addition to organizing the EMCC, we participate in many competitions
-        ourselves. At the 2024 HMMT February competition, team PEA Red placed
-        3rd out of 91 of the strongest teams in the nation.
+        ourselves. At the 2026 HMMT February competition, team PEA Chestnuts placed
+        2nd out of 113 of the strongest teams in the nation.
       </Typography>
       <br />
       <br />
@@ -29,10 +29,10 @@ const AboutUs = () => {
             verticalAlign: "middle",
             width: "60%"
           }}
-          src={require("../assets/clubPhoto.png")}
+          src={require("../assets/clubPhoto.jpeg")}
         />
       </center>
-      <SCaption>Figure 2: 2024-2025 Math Club</SCaption>
+      <SCaption>Figure 2: 2026-2027 Math Club</SCaption>
       <br />
       <SContentHeading variant="h4">Tournament Directors</SContentHeading>
       <br />

@@ -25,7 +25,7 @@ const Home = () => {
           .
         </SHeroSubheading> */}
         <SHeroSubheading variant="h6">
-          You can view the results, problems and solutions from past years' contests in the archives.
+          Registration is for EMCC 2027 is open! You can sign up <a href="/signup" style={{ color: "#fff", fontWeight: 700 }}>here</a>.
         </SHeroSubheading>
       </SHero>
       <br />

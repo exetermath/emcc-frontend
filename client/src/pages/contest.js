@@ -110,6 +110,10 @@ const Contest = () => {
             you are interested in this. The subsidization will be offered on a
             first-come, first-serve basis. <br /> */}
             <br />
+
+            <SLowkey variant="h5">Payment</SLowkey>
+            The registration fee is $60.00 per team and $20.00 per additional
+            individual. You can find the payment information in the coach portal. <br />
           </Typography>
         </section>
 
