@@ -31,7 +31,7 @@ const Home = () => {
       <br />
       <br />
       <SContent>
-        <Typography variant="h4" align="center">
+        {/* <Typography variant="h4" align="center">
           Sponsored by
           <br />
           <a
@@ -51,9 +51,7 @@ const Home = () => {
               src={require("../assets/hudsonRiverTrading.png")}
             />
           </a>
-        </Typography>
-
-        <br />
+        </Typography> */}
 
         <Typography variant="body1">
           The Exeter Math Club Competition is an annual math competition for
