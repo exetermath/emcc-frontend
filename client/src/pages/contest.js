@@ -59,7 +59,7 @@ const Contest = () => {
             <SCaption>Figure 1: The Academy Building</SCaption>
             <br />
             <SLowkey variant="h5">Eligibility</SLowkey>
-            Students in eighth grade and below may participate. 
+            Students in eighth grade and below may participate. In accordance to Academy policy, students must be at least 11 years old at the time of the competition.
             <br />
             <br />
             <SLowkey variant="h5">Teams</SLowkey>
@@ -77,25 +77,12 @@ const Contest = () => {
             would be happy to accomodate you!
             <br />
             <br />
-            {/* <SLowkey variant="h5">Registration</SLowkey>
-            Registering for the EMCC takes two steps:
-            <ol>
-              <li>
-                Create a coach account <a href="/signup">here</a>. (Returning
-                parents and coaches should create a new account, as server data
-                is reset each year.)
-              </li>
-              <li>Add teams and individuals in the coach portal.</li>
-              <li>
-                Complete the payment through the link in the coach portal. The
-                registration fee is $60.00 per team and $20.00 per additional
-                individual.
-              </li>
-            </ol>
-            Coaches may register as many teams and individuals as they would
-            like. Students do not need to create an account.
+            <SLowkey variant="h5">Proctors</SLowkey>
+            An adult proctor (parent or coach) must be present for each team, and each proctor may not supervise more than 15 students. 
+            During the competition, students will be under the supervision of students and faculty from Phillips Exeter Academy. 
+            However, team proctors should remain on campus during the competition in case of emergencies.
             <br />
-            <br /> */}
+            <br />
             <SLowkey variant="h5">Travel</SLowkey>
             Phillips Exeter Academy is located in Exeter, New Hampshire. We are
             an hour's drive from the Boston Logan airport. <br />
@@ -113,7 +100,8 @@ const Contest = () => {
 
             <SLowkey variant="h5">Payment</SLowkey>
             The registration fee is $60.00 per team and $20.00 per additional
-            individual. You can find the payment information in the coach portal. <br />
+            individual. You can find the payment information in the coach portal. 
+            Please note that payment through cash or check will not be accepted. <br />
           </Typography>
         </section>
 
