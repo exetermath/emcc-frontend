@@ -74,13 +74,13 @@ const Contest = () => {
             students, or a new team composed entirely of individuals. If you are
             the coach of a team with less than four students and you would not
             like additional individuals on your team, please reach out to us. We
-            would be happy to accomodate you!
+            would be happy to accommodate you!
             <br />
             <br />
-            <SLowkey variant="h5">Proctors</SLowkey>
-            An adult proctor (parent or coach) must be present for each team, and each proctor may not supervise more than 15 students. 
+            <SLowkey variant="h5">Chaperones</SLowkey>
+            An adult chaperone (parent or coach) must be present for each team, and each chaperone may not supervise more than 15 students. 
             During the competition, students will be under the supervision of students and faculty from Phillips Exeter Academy. 
-            However, team proctors should remain on campus during the competition in case of emergencies.
+            However, chaperones must remain on campus during the competition in case of emergencies.
             <br />
             <br />
             <SLowkey variant="h5">Travel</SLowkey>
