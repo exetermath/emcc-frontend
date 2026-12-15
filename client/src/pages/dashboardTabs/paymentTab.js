@@ -6,8 +6,8 @@ const PaymentTab = () => {
   return (
     <Box>
       <Typography variant="body1">
-        Payment for the 2027 EMCC has not yet opened. An email will be sent to all registered teams and individuals when payment opens.
-        {/* <a
+        {/* Payment for the 2027 EMCC has not yet opened. An email will be sent to all registered teams and individuals when payment opens. */}
+        <a
           href="https://secure.touchnet.com/C25385_ustores/web/store_cat.jsp?STOREID=2&CATID=55"
           target="_blank"
           rel="noopener noreferrer"
@@ -21,15 +21,13 @@ const PaymentTab = () => {
         individual.
         <br />
         <br />
+        In order for us to identify your order with your registration, 
+        <strong> please ensure that the coach's information is accurate.</strong> <br /> <br />
         As long as the correct number of teams/individuals are paid for, the
-        registration is good. In particular, even though the portal prompts for
-        student and team names, these questions are obsolete; it is okay to
-        enter placeholder names. The "Edit Competitors" tab in the dashboard is
-        the only place where student and team names need to be entered
-        correctly.
+        registration is good. 
         <br />
-        <br />
-        After registration closes on January 9th, you will receive an email
+        {/* <br /> */}
+        {/* After registration closes, you will receive an email
         confirming your payment. */}
       </Typography>{" "}
     </Box>
