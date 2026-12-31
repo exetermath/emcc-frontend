@@ -1,13 +1,14 @@
 import React from "react";
 
-import { Box, Typography } from "@material-ui/core";
+import { Box } from "@material-ui/core";
 
 import {
   SContentHeading,
   SHeading,
   SContent,
   SCaption,
-  SLowkey
+  SLowkey,
+  SProse
 } from "../styled_components";
 
 const sections = [
@@ -36,15 +37,17 @@ const Contest = () => {
       <SHeading variant="h2">Contest Information</SHeading>
       <SContent>
         <section id="general">
-          <Typography variant="body1">
+          <SProse>
             <TableOfContents />
-            <SContentHeading variant="h3">General Information</SContentHeading>
-            The Exeter Math Club Competition is an annual math competition for
-            middle schoolers. The competition is a day-long event that takes
-            place in-person at the Phillips Exeter Academy. The 2027 EMCC is on
-            Saturday, January 23, 2026.
-            <br />
-            <br />
+          </SProse>
+          <SContentHeading variant="h3">General Information</SContentHeading>
+          <SProse>
+            <p>
+              The Exeter Math Club Competition is an annual math competition for
+              middle schoolers. The competition is a day-long event that takes
+              place in-person at the Phillips Exeter Academy. The 2027 EMCC is
+              on Saturday, January 23, 2026.
+            </p>
             <center>
               <img
                 id="club_photo"
@@ -57,98 +60,129 @@ const Contest = () => {
               />
             </center>
             <SCaption>Figure 1: The Academy Building</SCaption>
-            <br />
             <SLowkey variant="h5">Eligibility</SLowkey>
-            Students in eighth grade and below may participate. In accordance to Academy policy, students must be at least 11 years old at the time of the competition.
-            <br />
-            <br />
+            <p>
+              Students in eighth grade and below may participate. In accordance
+              to Academy policy, students must be at least 11 years old at the
+              time of the competition.
+            </p>
             <SLowkey variant="h5">Teams</SLowkey>
-            The EMCC is composed of two individual rounds and two team rounds
-            (see <a href={`#format`}>format</a>). As such, every student will
-            participate on a team of four. If a student does not have a team,
-            their parent/coach may register them as an "individual".
-            <br />
-            <br />
-            Such individuals will be placed on a team before the
-            competition—this may either be a registered team with less than four
-            students, or a new team composed entirely of individuals. If you are
-            the coach of a team with less than four students and you would not
-            like additional individuals on your team, please reach out to us. We
-            would be happy to accommodate you!
-            <br />
-            <br />
+            <p>
+              The EMCC is composed of two individual rounds and two team rounds
+              (see <a href={`#format`}>format</a>). As such, every student will
+              participate on a team of four. If a student does not have a team,
+              their parent/coach may register them as an "individual".
+            </p>
+            <p>
+              Such individuals will be placed on a team before the
+              competition—this may either be a registered team with less than
+              four students, or a new team composed entirely of individuals. If
+              you are the coach of a team with less than four students and you
+              would not like additional individuals on your team, please reach
+              out to us. We would be happy to accommodate you!
+            </p>
             <SLowkey variant="h5">Chaperones</SLowkey>
-            An adult chaperone (parent or coach) must be present for each team, and each chaperone may not supervise more than 15 students. 
-            During the competition, students will be under the supervision of students and faculty from Phillips Exeter Academy. 
-            However, chaperones must remain on campus during the competition in case of emergencies.
-            <br />
-            <br />
+            <p>
+              An adult chaperone (parent or coach) must be present for each
+              team, and each chaperone may not supervise more than 15 students.
+              During the competition, students will be under the supervision of
+              students and faculty from Phillips Exeter Academy. However,
+              chaperones must remain on campus during the competition in case of
+              emergencies.
+            </p>
             <SLowkey variant="h5">Travel</SLowkey>
-            Phillips Exeter Academy is located in Exeter, New Hampshire. We are
-            an hour's drive from the Boston Logan airport. <br />
+            <p>
+              Phillips Exeter Academy is located in Exeter, New Hampshire. We
+              are an hour's drive from the Boston Logan airport, or a short walk
+              from Exeter's Amtrak station. Parking is avaliable on campus.
+            </p>
+            <p>
+              For teams planning to stay overnight in Exeter, two hotels are
+              located nearby:
+            </p>
+            <ul>
+              <li>
+                <a href="https://www.theexeterinn.com/">The Exeter Inn</a> is
+                within walking distance of the Academy.
+              </li>
+              <li>
+                <a href="https://www.hilton.com/en/hotels/mhtexhx-hampton-suites-exeter/">
+                  Hampton Inn &amp; Suites Exeter
+                </a>{" "}
+                is a 5-minute drive from the Academy.
+              </li>
+            </ul>
             {/* This year, thanks to
             the generous support of our sponsor,{" "}
             <a href="https://www.hudsonrivertrading.com/">
               Hudson River Trading
             </a>
-            , we are able to subsidize lodging costs for groups of four students
-            or more. Please reach out to{" "}
+            , we are able to subsidize lodging costs for groups of four
+            students or more. Please reach out to{" "}
             <a href="exetermathclub@gmail.com">exetermathclub@gmail.com</a> if
             you are interested in this. The subsidization will be offered on a
-            first-come, first-serve basis. <br /> */}
-            <br />
-
+            first-come, first-serve basis. */}
             <SLowkey variant="h5">Payment</SLowkey>
-            The registration fee is $60.00 per team and $20.00 per additional
-            individual. You can find the payment information in the coach portal. 
-            Please note that payment through cash or check will not be accepted. <br />
-          </Typography>
+            <p>
+              The registration fee is $60.00 per team and $20.00 per additional
+              individual. You can find the payment information in the coach
+              portal. Please note that payment through cash or check will not be
+              accepted.
+            </p>
+          </SProse>
         </section>
 
         <br />
         <section id="format">
-          <Typography variant="body1">
-            <SContentHeading variant="h3">Format</SContentHeading>
-            The EMCC is composed of four rounds: the Speed Round, the Accuracy
-            Round, the Team Round and the Guts Round. There is no distinction in
-            the types of problems that may appear on each round. For each round,
-            problems are roughly ordered in increasing difficulty. <br />
-            <br />
+          <SContentHeading variant="h3">Format</SContentHeading>
+          <SProse>
+            <p>
+              The EMCC is composed of four rounds: the Speed Round, the Accuracy
+              Round, the Team Round and the Guts Round. There is no distinction
+              in the types of problems that may appear on each round. For each
+              round, problems are roughly ordered in increasing difficulty.
+            </p>
             <SLowkey variant="h5">Speed Round</SLowkey>
-            The Speed Round is the first of two individual rounds. There are 20
-            questions to be solved in 25 minutes. Each question is worth 1
-            point. <br />
-            <br />
+            <p>
+              The Speed Round is the first of two individual rounds. There are
+              20 questions to be solved in 25 minutes. Each question is worth 1
+              point.
+            </p>
             <SLowkey variant="h5">Accuracy Round</SLowkey>
-            The Accuracy Round is the second individual round. There are 10
-            questions to be solved in 45 minutes. Each question is worth 2
-            points. <br />
-            <br />
+            <p>
+              The Accuracy Round is the second individual round. There are 10
+              questions to be solved in 45 minutes. Each question is worth 2
+              points.
+            </p>
             <SLowkey variant="h5">Team Round</SLowkey>
-            The Team Round is the first of two team-based rounds. Team members
-            work together to solve 15 questions in 60 minutes. Each question is
-            worth 12 points. <br />
-            <br />
+            <p>
+              The Team Round is the first of two team-based rounds. Team members
+              work together to solve 15 questions in 60 minutes. Each question
+              is worth 12 points.
+            </p>
             <SLowkey variant="h5">Guts Round</SLowkey>
-            The Guts Round is the second team-based round. Team members work
-            together to solve 24 questions in 75 minutes. The point value of
-            each question increases as the test progresses (see the next
-            section). The Guts Round is divided into six sets of four problems.
-            Beginning from the first set, a team must submit their answers to
-            the set before receiving the problems in the subsequent set. The
-            team can work on one set for as long as they wish (within the 75
-            minute time limit). Once submitted, answers to previous sets cannot
-            be changed. During the Guts Round, a live scoreboard shows the
-            progress and score of each team. <br /> <br />
-            In addition to the six mathematical sets, there is an "estimation
-            set" that comes after the sixth set. The four questions on this set
-            are estimation-based.
-            <br />
-            <br />
-            Past rounds can be found <a href="/archives">here</a>.<br />
-            <br />
+            <p>
+              The Guts Round is the second team-based round. Team members work
+              together to solve 24 questions in 75 minutes. The point value of
+              each question increases as the test progresses (see the next
+              section). The Guts Round is divided into six sets of four
+              problems. Beginning from the first set, a team must submit their
+              answers to the set before receiving the problems in the subsequent
+              set. The team can work on one set for as long as they wish (within
+              the 75 minute time limit). Once submitted, answers to previous
+              sets cannot be changed. During the Guts Round, a live scoreboard
+              shows the progress and score of each team.
+            </p>
+            <p>
+              In addition to the six mathematical sets, there is an "estimation
+              set" that comes after the sixth set. The four questions on this set
+              are estimation-based.
+            </p>
+            <p>
+              Past rounds can be found <a href="/archives">here</a>.
+            </p>
             <SLowkey variant="h5">Scoring and Tie-Breaking</SLowkey>
-            Rounds are scored as follows:
+            <p>Rounds are scored as follows:</p>
             <ul>
               <li>
                 <b>Speed Round:</b> 20 questions, each worth 1 point, for a
@@ -170,15 +204,17 @@ const Contest = () => {
                 team to score 180/160 on the Guts round.
               </li>
             </ul>
-            An individual's overall score is the sum of the points earned on the
-            Speed Round and Accuracy Round, for a total of up to 40 points. A
-            team's overall score (their <i>sweepstakes score</i>) is the sum of
-            the four individual scores and the points earned on the Team Round
-            and the Guts Round, for a total of up to 500 points.
-            <br />
-            <br />
-            In the case of a tie in any round, the tie will be broken as
-            follows.
+            <p>
+              An individual's overall score is the sum of the points earned on
+              the Speed Round and Accuracy Round, for a total of up to 40
+              points. A team's overall score (their <i>sweepstakes score</i>) is
+              the sum of the four individual scores and the points earned on the
+              Team Round and the Guts Round, for a total of up to 500 points.
+            </p>
+            <p>
+              In the case of a tie in any round, the tie will be broken as
+              follows.
+            </p>
             <ul>
               <li>
                 <b>Within a single round:</b> The student or team who solved the
@@ -202,18 +238,21 @@ const Contest = () => {
                 round will be ranked higher.
               </li>
             </ul>
-          </Typography>
+          </SProse>
         </section>
         <br />
         <section id="rules">
-          <Typography variant="body1">
-            <SContentHeading variant="h3">Rules</SContentHeading>
-            Calculators or any other kind of computational aid are prohibited in
-            the competition. Rulers, compasses, protractors or any other kind of
-            drawing aid are also prohibited. Any individual or team which breaks
-            these rules will be disqualified. We suggest bringing plenty of
-            pencils, a pencil sharpener, water and snacks to the competition.
-          </Typography>
+          <SContentHeading variant="h3">Rules</SContentHeading>
+          <SProse>
+            <p>
+              Calculators or any other kind of computational aid are prohibited
+              in the competition. Rulers, compasses, protractors or any other
+              kind of drawing aid are also prohibited. Any individual or team
+              which breaks these rules will be disqualified. We suggest bringing
+              plenty of pencils, a pencil sharpener, water and snacks to the
+              competition.
+            </p>
+          </SProse>
         </section>
       </SContent>
     </Box>

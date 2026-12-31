@@ -81,5 +81,18 @@ export const SCaption = styled(Typography)({
 });
 
 export const SLowkey = styled(Typography)({
-  fontWeight: 700
+  fontWeight: 700,
+  marginTop: "1em"
 });
+
+export const SProse = styled("div")(({ theme }) => ({
+  ...theme.typography.body1,
+  "& p": {
+    marginTop: 0,
+    marginBottom: ".7em"
+  },
+  "& ul, & ol": {
+    marginTop: 0,
+    marginBottom: ".7em"
+  }
+}));
